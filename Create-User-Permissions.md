@@ -12,6 +12,7 @@ $user->addPermission('user');
 // create update permission on user alias
 // set its permission to false
 $user->addPermission('update.user', false);
+$user->addPermission('view.phone.user', true);
 
 // pass permissions array to user alias
 $user->addPermission('user', [
