@@ -24,10 +24,9 @@ if you need to provide your own controller methods to protect you have to define
 
 #### Protect route group
 
-You may protect the group route by using
+Protecting routes are easy. Following checks if user has an `administrator` role.
 
 ```php
-// check if user has an `administrator` role.
 Route::group(['prefix' => 'user', 
               'middleware' => ['auth', 'acl'],
               'is' => 'administrator'], function () {
@@ -35,11 +34,9 @@ Route::group(['prefix' => 'user',
 });
 ```
 
-Or 
+Or check if user has an `administrator` role and has permissions `create.user, delete.user`
 
 ```php
-// check if user has an `administrator` role.
-// and has permissions create.user, delete.user
 Route::group(['prefix' => 'user', 
               'middleware' => ['auth', 'acl'],
               'is' => 'administrator',
@@ -49,14 +46,11 @@ Route::group(['prefix' => 'user',
 ```
 
 
-Or protect crud methods
+Or protect crud methods by `user` permission alias. Crud methods are determined by HTTP GET, PUT, POST, DELETE methods, unless you define your own methods in `protect_methods`.
+
 > **Note:** `protect_alias` and `can` methods cannot be used in conjunction.
 
 ```php
-// check if user has an `administrator` role.
-// and protects crud methods by user alias
-// crud methods are determined by HTTP GET, PUT, POST, DELETE methods
-// unless you define your own crud methods.
 Route::group(['prefix' => 'user', 
               'middleware' => ['auth', 'acl'],
               'is' => 'administrator',
