@@ -4,6 +4,8 @@ User permissions work same way as role permissions except the fact user permissi
 
 An alias has set of permissions stored as json in database.
 
+#### Adding User Permissions
+
 ```php
 $user = User::first();
 
