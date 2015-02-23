@@ -21,7 +21,7 @@ After that, run composer install to install the package.
 Next, add the `HasRole` trait to your User model:
 
 ```php
-use Kodeine\ACL\HasRole;
+use Kodeine\Acl\HasRole;
 
 class User extends Model implements AuthenticatableContract, CanResetPasswordContract
 {
