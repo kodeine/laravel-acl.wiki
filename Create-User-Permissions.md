@@ -32,9 +32,9 @@ $user->addPermission('user', [
 
 ```php
 // remove an alias
-$user->addPermission('user');
+$user->removePermission('user');
 
-// delete update permission from user
+// remove update permission from user
 $user->removePermission('update.user');
 
 $user->removePermission('user', [
