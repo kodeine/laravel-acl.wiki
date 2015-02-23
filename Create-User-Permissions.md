@@ -22,3 +22,5 @@ $user->addPermission('user', [
      'view.blog' => false
 ]);
 ```
+
+> **Note:** If permission alias or permissions already exists, it will update the value.
