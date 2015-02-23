@@ -3,7 +3,7 @@
 #### Table of contents
 ***
 
-* Installation
+* [Installation](https://github.com/kodeine/laravel-acl/wiki/Installation)
 * Working With ACL
     * [Create Roles](https://github.com/kodeine/laravel-acl/wiki/Create-Roles)
         * Assign Roles To User
