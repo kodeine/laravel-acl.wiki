@@ -3,6 +3,7 @@
 Get permissions assigned to a role.
 
 ```php
+$roleAdmin = Role::first();
 $roleAdmin->getPermissions();
 ```
 
