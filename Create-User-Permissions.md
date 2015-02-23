@@ -23,4 +23,4 @@ $user->addPermission('user', [
 ]);
 ```
 
-> **Note:** If permission alias or permissions already exists, it will update the value.
+> **Note:** If permission alias or permission already exists, it will update the value.
