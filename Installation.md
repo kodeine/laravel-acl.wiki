@@ -5,7 +5,7 @@
 Add this to your composer.json file, in the require object:
 
 ```javascript
-"kodeine/laravel-acl": "dev-master"
+"kodeine/laravel-acl" : "dev-master"
 ```
 
 After that, run composer install to install the package.
@@ -14,6 +14,7 @@ After that, run composer install to install the package.
 ## Configuration
 
 #### Register Service Provider
+
 Add the package to your application service providers in `config/app.php`
 
 ```php
@@ -25,7 +26,7 @@ Add the package to your application service providers in `config/app.php`
 
 Publish the package migrations to your application.
 
-    $ php artisan vendor:publish
+    $ php artisan vendor:publish --provider="Kodeine\Acl\AclServiceProvider"
 
 Run migrations.
 
