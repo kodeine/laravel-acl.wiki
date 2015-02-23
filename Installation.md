@@ -22,10 +22,9 @@ Next, add the `HasRole`, `HasPermission` traits to your User model:
 
 ```php
 use Kodeine\ACL\HasRole;
-use Kodeine\ACL\HasPermission;
 
 class User extends Model implements AuthenticatableContract, CanResetPasswordContract
 {
-    use Authenticatable, CanResetPassword, HasRole, HasPermission;
+    use Authenticatable, CanResetPassword, HasRole;
 }
 ```
