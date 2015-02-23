@@ -4,20 +4,6 @@ User permissions work same way as role permissions except the fact user permissi
 
 An alias has set of permissions stored as json in database.
 
-#### Use Trait
-Include `HasUserPermission` Trait to have users level permissions overriding role level permissions.
-
-```php
-use Kodeine\Domain\Models\Traits\HasRole;
-use Kodeine\Domain\Models\Traits\HasPermission;
-use Kodeine\Domain\Models\Traits\HasUserPermission;
-
-class User extends Model implements AuthenticatableContract, CanResetPasswordContract
-{
-
-    use Authenticatable, CanResetPassword, HasRole, HasPermission, HasUserPermission;
-```
-
 #### Adding User Permissions
 
 ```php
