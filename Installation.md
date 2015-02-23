@@ -20,10 +20,10 @@ After that, run composer install to install the package.
 Add the following to your `app/Kernel.php`
 
 ```php
-    protected $routeMiddleware = [
-        ....
-        'acl'        => 'App\Http\Middleware\HasPermission',
-    ];
+protected $routeMiddleware = [
+    ....
+    'acl' => 'App\Http\Middleware\HasPermission',
+];
 ```
 
 #### Model Setup
