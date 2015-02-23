@@ -5,18 +5,18 @@
 
 * Installation
 * Working With ACL
-    * Create Roles
+    * [Create Roles](https://github.com/kodeine/laravel-acl/wiki/Create-Roles)
         * Assign Roles To User
         * Revoke Roles From User
         * Sync Roles To User
         * Revoke All User Roles
-    * Create Permissions
+    * [Create Permissions](https://github.com/kodeine/laravel-acl/wiki/Create-Permissions)
         * Assign Permissions to Role
         * Revoke Permissions from Role
         * Sync Role Permissions
         * Revoke All Permissions From a Role
-    * Get Role Permissions
-    * Get User Permissions
-    * Validate Permissions and Roles.
+    * [Get Role Permissions](https://github.com/kodeine/laravel-acl/wiki/Get-Permissions)
+    * [Get User Permissions](https://github.com/kodeine/laravel-acl/wiki/Get-Permissions)
+    * [Validate Permissions and Roles](https://github.com/kodeine/laravel-acl/wiki/Validate-Permissions-and-Roles)
         * Validate Roles
         * Validate Permissions
