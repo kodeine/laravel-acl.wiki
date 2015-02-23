@@ -11,6 +11,7 @@ $user = User::first();
 
 // create crud permissions
 // create.user, view.user, update.user, delete.user
+// returns false if alias exists.
 $user->addPermission('user');
 
 // update permission on user alias
@@ -26,3 +27,18 @@ $user->addPermission('user', [
 ```
 
 > **Note:** If alias or permission already exists, it will update the existing permission's value.
+
+#### Removing User Permissions
+
+```php
+// remove an alias
+$user->addPermission('user');
+
+// delete update permission from user
+$user->removePermission('update.user');
+
+$user->removePermission('user', [
+     'view.phone'
+     'view.blog'
+]);
+```
