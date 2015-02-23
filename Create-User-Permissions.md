@@ -2,6 +2,8 @@
 
 User permissions work same way as role permissions except the fact user permissions override the default role permissions.
 
+An alias has set of permissions stored as json in database.
+
 ```php
 $user = User::first();
 
@@ -9,7 +11,7 @@ $user = User::first();
 // create.user, view.user, update.user, delete.user
 $user->addPermission('user');
 
-// create update permission on user alias
+// update permission on user alias
 // set its permission to false
 $user->addPermission('update.user', false);
 $user->addPermission('view.phone.user', true);
