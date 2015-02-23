@@ -22,4 +22,4 @@
     * [Validate Permissions and Roles](https://github.com/kodeine/laravel-acl/wiki/Validate-Permissions-and-Roles)
         * Validate Roles
         * Validate Permissions
-* Protect Routes
+* [Protect Routes](https://github.com/kodeine/laravel-acl/wiki/Protect-Routes)
