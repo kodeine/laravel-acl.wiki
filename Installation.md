@@ -24,16 +24,25 @@ Add the package to your application service providers in `config/app.php`
 ],
 ```
 
-Publish the package migrations to your application.
+*Publish the package migrations to your application.*
 
     $ php artisan vendor:publish --provider="Kodeine\Acl\AclServiceProvider"
 
-Run migrations.
+*Run migrations.*
 
     $ php artisan migrate
 
-Use your own models.
- * Once you publish, it publishes the configuration file as well where you can define your own models which extends to acl model.
+*Use your own models.*
+
+Once you publish, it publishes the configuration file as well where you can define your own models which extends to acl model.
+
+```php
+return [
+    'role'       => 'Kodeine\Acl\Role',
+    'permission' => 'Kodeine\Acl\Permission',
+];
+
+```
 
 #### Middleware Setup
 Add the following to your `app/Kernel.php`
