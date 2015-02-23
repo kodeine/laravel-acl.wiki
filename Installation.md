@@ -32,6 +32,8 @@ Run migrations.
 
     $ php artisan migrate
 
+Use your own models.
+ * Once you publish, it publishes the configuration file as well where you can define your own models which extends to acl model.
 
 #### Middleware Setup
 Add the following to your `app/Kernel.php`
