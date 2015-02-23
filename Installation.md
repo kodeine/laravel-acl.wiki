@@ -10,18 +10,16 @@ Add this to your composer.json file, in the require object:
 
 After that, run composer install to install the package.
 
+
+## Configuration
+
 #### Register Service Provider
 Add the package to your application service providers in `config/app.php`
 
 ```php
 'providers' => [
-    
-    'Illuminate\Foundation\Providers\ArtisanServiceProvider',
-    'Illuminate\Auth\AuthServiceProvider',
     ...
-    
     'Kodeine\Acl\AclServiceProvider',
-
 ],
 ```
 
@@ -32,9 +30,6 @@ Publish the package migrations to your application.
 Run migrations.
 
     $ php artisan migrate
-
-
-## Configuration
 
 
 #### Middleware Setup
