@@ -1,5 +1,4 @@
-
-Create Roles
-Create Permissions
-Get Permissions
-Validate Permissions and Roles
+* Create Roles
+* Create Permissions
+* Get Permissions
+* Validate Permissions and Roles
