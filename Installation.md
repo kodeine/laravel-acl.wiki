@@ -34,7 +34,7 @@ Add the package to your application service providers in `config/app.php`
 
 *Use your own models.*
 
-Once you publish, it publishes the configuration file as well where you can define your own models which extends to acl model.
+Once you publish, it publishes the configuration file where you can define your own models which extends to Acl models.
 
 ```php
 return [
