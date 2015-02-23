@@ -16,6 +16,16 @@ After that, run composer install to install the package.
 ## Configuration
 
 
+#### Middleware Setup
+Add the following to your `app/Kernel.php`
+
+```php
+    protected $routeMiddleware = [
+        ....
+        'acl'        => 'App\Http\Middleware\HasPermission',
+    ];
+```
+
 #### Model Setup
 
 Next, add the `HasRole` trait to your User model:
