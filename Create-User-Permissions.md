@@ -17,6 +17,7 @@ class User extends Model implements AuthenticatableContract, CanResetPasswordCon
 
     use Authenticatable, CanResetPassword, HasRole, HasPermission, HasUserPermission;
 ```
+
 #### Adding User Permissions
 
 ```php
