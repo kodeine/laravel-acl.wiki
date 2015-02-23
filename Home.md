@@ -15,6 +15,11 @@
         * Revoke Permissions from Role
         * Sync Role Permissions
         * Revoke All Permissions From a Role
+    * [Create Permissions](https://github.com/kodeine/laravel-acl/wiki/Create-User-Permissions)
+        * Assign Permissions to User
+        * Revoke Permissions from User
+        * Sync User Permissions
+        * Revoke All Permissions From a User
     * [Get Role Permissions](https://github.com/kodeine/laravel-acl/wiki/Get-Permissions)
     * [Get User Permissions](https://github.com/kodeine/laravel-acl/wiki/Get-Permissions)
     * [Validate Permissions and Roles](https://github.com/kodeine/laravel-acl/wiki/Validate-Permissions-and-Roles)
