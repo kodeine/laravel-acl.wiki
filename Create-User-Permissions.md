@@ -42,3 +42,13 @@ $user->removePermission('user', [
      'view.blog'
 ]);
 ```
+
+#### Get User Permissions
+
+Get permissions assigned to a user.
+
+```php
+$user = User::first();
+$user->getPermissions();
+```
+
