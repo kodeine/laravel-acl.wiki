@@ -58,3 +58,14 @@ Route::group(['prefix' => 'user',
     Route::resource('user', 'UsersController');
 });
 ```
+
+#### Protect route
+Protecting single route is just as easy as setting a group route. Simply use the same params.
+
+```php
+Route::get('/dashboard', [
+     'uses'        => 'DashboardController@index',
+    'middleware'   => ['auth', 'acl'],
+    'is'           => 'administrator',
+    'can'          => 'view.dashboard');
+```
