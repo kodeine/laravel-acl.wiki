@@ -4,7 +4,7 @@ User permissions work same way as role permissions except the fact user permissi
 
 An alias has set of permissions stored as json in database.
 
-#### Install on demand
+#### Use Trait
 Include `HasUserPermission` Trait to have users level permissions overriding role level permissions.
 
 ```php
