@@ -1,7 +1,23 @@
 
 ## Protecting Routes using middleware
 
-Protecting routes is easy using middleware.
+ACL determines if controller methods have Resource methods (index, create, store, etc) or are RESTful.
+If method names are not resource (different than index, create, store), it goes with RESTful check (HTTP method GET, POST, PUT, DELETE).
+
+If you have neither of those, you must define `protect_methods` param and pass your crud method names to protect.
+
+For example, when a user will view it will be a GET request, so ACL will check if its a resource method, if not it goes restful and will know its GET method so `view` has to be protected, hence user must have `view.user` permission.
+
+If you pass `protect_methods`, you define your own method names to protect resource.
+
+```php
+ [
+   'create' => ['store'],    // protects store() method on create.user (create.alias)
+   'view'   => ['index', 'create', 'show', 'edit'],     // protects index(), create(), show(), edit() methods on view.user permission.
+   'update' => ['update'],
+   'delete' => ['destroy']
+]
+```
 
 #### Params definitions.
 * validate if user has a role, `['is' => 'administrator']`
@@ -22,7 +38,7 @@ if you need to provide your own controller methods to protect you have to define
 ]];
 ```
 
-#### Protect route group
+#### Protect route group/resource
 
 Protecting routes are easy. Following checks if user has an `administrator` role.
 
@@ -32,6 +48,16 @@ Route::group(['prefix' => 'user',
               'is' => 'administrator'], function () {
     Route::resource('user', 'UsersController');
 });
+```
+
+Or
+
+```php
+Route::resource('user', 'UsersController', [
+    'middleware'    => ['auth', 'acl'],
+    'is'            => 'administrator',
+    'protect_alias' => 'user' // only if protecting crud methods.
+]);
 ```
 
 Or check if user has an `administrator` role and has permissions `create.user, delete.user`
