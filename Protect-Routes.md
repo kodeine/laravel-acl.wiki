@@ -1,12 +1,12 @@
 
 ## Protecting Routes using middleware
 
-ACL determines if controller methods have Resource methods (index, create, store, etc) or are RESTful.
+ACL determines if controller have resource methods (index, create, store, etc) or are RESTful.
 If method names are not resource (different than index, create, store), it goes with RESTful check (HTTP method GET, POST, PUT, DELETE).
 
-If you have neither of those, you must define `protect_methods` param and pass your crud method names to protect.
+In your project if neither of those are viable, `protect_methods` param must be defined to pass an array of methods which needs to be protected on crud.
 
-For example, when a user will view it will be a GET request, so ACL will check if its a resource method, if not it goes restful and will know its GET method so `view` has to be protected, hence user must have `view.user` permission.
+For example, when a user views content it will be a GET request, so ACL will check if its a resource method, if not it goes restful and will know its GET method so `view` has to be protected, hence user must have `view.user` permission.
 
 If you pass `protect_methods`, you define your own method names to protect resource.
 
@@ -45,19 +45,10 @@ Protecting routes are easy. Following checks if user has an `administrator` role
 ```php
 Route::group(['prefix' => 'user', 
               'middleware' => ['auth', 'acl'],
-              'is' => 'administrator'], function () {
+              'is' => 'administrator'], 
+function () {
     Route::resource('user', 'UsersController');
 });
-```
-
-Or
-
-```php
-Route::resource('user', 'UsersController', [
-    'middleware'    => ['auth', 'acl'],
-    'is'            => 'administrator',
-    'protect_alias' => 'user' // only if protecting crud methods.
-]);
 ```
 
 Or check if user has an `administrator` role and has permissions `create.user, delete.user`
@@ -66,21 +57,22 @@ Or check if user has an `administrator` role and has permissions `create.user, d
 Route::group(['prefix' => 'user', 
               'middleware' => ['auth', 'acl'],
               'is' => 'administrator',
-              'can' => 'create.user, delete.user'], function () {
+              'can' => 'create.user, delete.user'], 
+function () {
     Route::resource('user', 'UsersController');
 });
 ```
 
+Or protect crud methods by `user` permission alias.
 
-Or protect crud methods by `user` permission alias. Crud methods are determined by HTTP GET, PUT, POST, DELETE methods, unless you define your own methods in `protect_methods`.
-
-> **Note:** `protect_alias` and `can` methods cannot be used in conjunction.
+> **Note:** `protect_alias` and `can` param's cannot be used in conjunction.
 
 ```php
 Route::group(['prefix' => 'user', 
               'middleware' => ['auth', 'acl'],
               'is' => 'administrator',
-              'protect_alias' => 'user'], function () {
+              'protect_alias' => 'user'], 
+function () {
     Route::resource('user', 'UsersController');
 });
 ```
@@ -94,4 +86,14 @@ Route::get('/dashboard', [
     'middleware'   => ['auth', 'acl'],
     'is'           => 'administrator',
     'can'          => 'view.dashboard');
+```
+
+Or protect crud methods by `dashboard` alias.
+
+```php
+Route::get('/dashboard', [
+    'uses'          => 'DashboardController@index',
+    'middleware'    => ['auth', 'acl'],
+    'is'            => 'administrator',
+    'protect_alias' => 'dashboard');
 ```
