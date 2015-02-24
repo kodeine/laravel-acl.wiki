@@ -38,8 +38,8 @@ Once you publish, it publishes the configuration file where you can define your 
 
 ```php
 return [
-    'role'       => 'Kodeine\Acl\Role',
-    'permission' => 'Kodeine\Acl\Permission',
+    'role'       => 'Kodeine\Acl\Models\Eloquent\Role',
+    'permission' => 'Kodeine\Acl\Models\Eloquent\Permission',
 ];
 
 ```
