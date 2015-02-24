@@ -59,7 +59,7 @@ protected $routeMiddleware = [
 Next, add the `HasRole` trait to your User model:
 
 ```php
-use Kodeine\Acl\HasRole;
+use Kodeine\Acl\Traits\HasRole;
 
 class User extends Model implements AuthenticatableContract, CanResetPasswordContract
 {
