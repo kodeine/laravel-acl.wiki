@@ -50,7 +50,7 @@ Add the following to your `app/Kernel.php`
 ```php
 protected $routeMiddleware = [
     ....
-    'acl' => 'App\Http\Middleware\HasPermission',
+    'acl' => 'Kodeine\Acl\Middleware\HasPermission',
 ];
 ```
 
