@@ -53,7 +53,7 @@ Or `multiple permissions` at once:
 // multiple permissions in an array
 $roleAdmin->assignPermission(array($permUser, $permPost->id));
 // or mutiple role slugs separated by comma or pipe.
-$roleAdmin->assignPermission('user, 'post');
+$roleAdmin->assignPermission('user, post');
 ```
 
 > **Note:** The system will throw an exception if permission does not exists.
@@ -80,7 +80,7 @@ Or `multiple permissions` at once:
 // multiple permissions in an array
 $roleAdmin->assignPermission(array($permUser, $permPost->id));
 // or mutiple role slugs separated by comma or pipe.
-$roleAdmin->assignPermission('user, 'post');
+$roleAdmin->assignPermission('user, post');
 ```
 
 > **Note:** The system will throw an exception if role does not exists.
