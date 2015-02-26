@@ -5,6 +5,14 @@
 Lets create your first roles.
 
 ```php
+$roleAdmin = new Role();
+$roleAdmin->name = 'Administrator';
+$roleAdmin->slug = 'administrator';
+$roleAdmin->description = 'manage administration privileges';
+$roleAdmin->save();
+
+//or create array method
+
 $role = new Role();
 $roleAdmin = $role->create([
     'name' => 'Administrator',
