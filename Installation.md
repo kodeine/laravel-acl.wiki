@@ -45,7 +45,7 @@ return [
 ```
 
 #### Middleware Setup
-Add the following to your `app/Kernel.php`
+Add the following to your `app/Http/Kernel.php`
 
 ```php
 protected $routeMiddleware = [
