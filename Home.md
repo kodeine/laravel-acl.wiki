@@ -17,6 +17,7 @@
         * Revoke All Permissions From a Role
     * [Create User Permissions](https://github.com/kodeine/laravel-acl/wiki/Create-User-Permissions)
         * User permissions work same way as role permissions except the fact user permissions override the assigned role permissions.
+    * [Permissions Inheritance](https://github.com/kodeine/laravel-acl/wiki/Permissions-Inheritance)
     * [Get Role Permissions](https://github.com/kodeine/laravel-acl/wiki/Get-Permissions)
     * [Get User Permissions](https://github.com/kodeine/laravel-acl/wiki/Get-Permissions)
     * [Validate Permissions and Roles](https://github.com/kodeine/laravel-acl/wiki/Validate-Permissions-and-Roles)
