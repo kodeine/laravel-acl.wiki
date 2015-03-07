@@ -65,12 +65,11 @@ function () {
 
 Or protect crud methods by `user` permission alias.
 
-> **Note:** `protect_alias` and `can` param's cannot be used in conjunction.
-
 ```php
 Route::group(['prefix' => 'user', 
               'middleware' => ['auth', 'acl'],
               'is' => 'administrator',
+              'can' => 'do.something',
               'protect_alias' => 'user'], 
 function () {
     Route::resource('user', 'UsersController');
