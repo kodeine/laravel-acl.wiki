@@ -4,19 +4,34 @@
 
 Roles can be validated by calling `is` method.
 
-> Validate based on User
+Validate based on User. 
+
+> Method is() supports comma for AND and pipe as OR operator. Or you can pass operator as a second param.
 
 ```php
 $user = User::first();
 $user->is('administrator');
 $user->isAdministrator();	// using method
+
+// using pipe as OR operator
+// any one role allowed will result to true.
+$user->is('administrator|moderator');
+
+// using comma as AND operator
+// all roles defined must be allowed to result true.
+$user->is('administrator,moderator');
+
+// or pass second param as operator
+$user->is(array('administrator', 'moderator'), 'or');
 ```
 
 #### Validate Permissions
 
 Permissions can be validated by calling `can` method.
 
-> Permissions in can() supports comma for AND and pipe as OR operator. Or you can pass operator as a second param.
+Validate based on Role. 
+
+> Method can() supports comma for AND and pipe as OR operator. Or you can pass operator as a second param.
 
 ```php
 $admin = Role::first();	// administrator
