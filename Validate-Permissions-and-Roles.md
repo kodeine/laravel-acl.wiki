@@ -16,7 +16,7 @@ $user->isAdministrator();	// using method
 
 Permissions can be validated by calling `can` method.
 
-> Validate based on a Role
+> Permissions in can() supports comma for AND and pipe as OR operator. Or you can pass operator as a second param.
 
 ```php
 $admin = Role::first();	// administrator
@@ -26,8 +26,16 @@ $admin->canViewUser();	// using method.
 // by an array
 $admin->can(array('view.user', 'edit.user'));
 
-// multiple validations by comma, pipe separated
-$admin->can('view.user, edit.user, view.admin, delete.admin');
+// by an array with or operator
+$admin->can(array('view.user', 'edit.user'), 'or');
+
+// using pipe as OR operator
+// any allowed permission will result to true.
+$admin->can('view.user|edit.user|view.admin|delete.admin');
+
+// using comma as AND operator
+// all permissions defined must be allowed to result true.
+$admin->can('view.user,edit.user,view.admin,delete.admin');
 ```
 
 > Validate based on User
