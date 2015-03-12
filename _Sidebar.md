@@ -3,7 +3,7 @@
 * [Work with Roles](https://github.com/kodeine/laravel-acl/wiki/Create-Roles)
 * [Work with Permissions](https://github.com/kodeine/laravel-acl/wiki/Create-Permissions)
 * [Work with User Permissions](https://github.com/kodeine/laravel-acl/wiki/Create-User-Permissions)
-* [Permissions Inheritance](https://github.com/kodeine/laravel-acl/wiki/Permissions-Inheritance)
+* [Work with Permissions Inheritance](https://github.com/kodeine/laravel-acl/wiki/Permissions-Inheritance)
 * [Get Permissions](https://github.com/kodeine/laravel-acl/wiki/Get-Permissions)
 * [Validate Permissions and Roles](https://github.com/kodeine/laravel-acl/wiki/Validate-Permissions-and-Roles)
 * [Protect Routes](https://github.com/kodeine/laravel-acl/wiki/Protect-Routes)
