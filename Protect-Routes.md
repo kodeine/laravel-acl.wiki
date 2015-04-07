@@ -84,7 +84,7 @@ Route::get('/dashboard', [
     'uses'        => 'DashboardController@index',
     'middleware'   => ['auth', 'acl'],
     'is'           => 'administrator',
-    'can'          => 'view.dashboard');
+    'can'          => 'view.dashboard']);
 ```
 
 Or protect crud methods by `dashboard` alias.
@@ -94,5 +94,5 @@ Route::get('/dashboard', [
     'uses'          => 'DashboardController@index',
     'middleware'    => ['auth', 'acl'],
     'is'            => 'administrator',
-    'protect_alias' => 'dashboard');
+    'protect_alias' => 'dashboard']);
 ```
