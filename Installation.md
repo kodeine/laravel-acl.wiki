@@ -8,7 +8,7 @@ Add this to your composer.json file, in the require object:
 "kodeine/laravel-acl" : "dev-master"
 ```
 
-After that, run composer install to install the package.
+After that, run 'composer update' to install the package.
 
 
 ## Configuration
