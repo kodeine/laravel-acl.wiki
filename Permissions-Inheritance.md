@@ -5,7 +5,11 @@ You can bind multiple permissions together so they inherit ones permission.
 #### Why inheritance is needed?
 In some cases, you have same permission but different approach to it on different roles. For example a `client` will have different permissions on an `admin role` and different on `manager role`. If we don't use inheritance we are bundled with a lot of validations like `Auth::user()->can('view.client.as.manager|view.client.as.admin|view.client.as.webdev|...')` and the list can go on with each type of role. To make it simpler, we use permission inheritance. We can just validate permission using `Auth::user()->can('view.client')` and that makes life a lot easier. Therefore, a single permission named `client` will work different for admin or other roles.
 
-Let the example code speak. I have changed the example below with a `Teacher` and `Student` roles.
+Let the example code speak.
+
+> **NOTE:** The example below will only work as expected with **'ntfs' => false** set in the *config/acl.php* file.  By default, this value is set to **true**, so update accordingly if this is how you want the permission inheritance to work.
+
+I have changed the example below with a `Teacher` and `Student` roles.
 
 #### First we create Roles.
 ```php
