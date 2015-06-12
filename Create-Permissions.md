@@ -45,6 +45,8 @@ $roleAdmin->assignPermission($permUser);
 $roleAdmin->assignPermission($permUser->id);
 // or by name
 $roleAdmin->assignPermission('user');
+// or by collection
+$roleAdmin->assignPermission(Permission::all());
 ```
 
 Or `multiple permissions` at once:
@@ -72,6 +74,8 @@ $roleAdmin->revokePermission($permUser);
 $roleAdmin->revokePermission($permUser->id);
 // or by name
 $roleAdmin->revokePermission('user');
+// or by collection
+$roleAdmin->revokePermission(Permission::all());
 ```
 
 Or `multiple permissions` at once:
@@ -93,6 +97,8 @@ You can pass an array of role objects,ids or slugs to sync them to a user.
 $roleAdmin->syncPermissions([1,2,3]);
 $roleAdmin->syncPermissions('user, post');
 $roleAdmin->syncPermissions((array($permUser, $permPost));
+// or by collection
+$roleAdmin->syncPermissions(Permission::all());
 ```
 
 > **Note:** The system will throw an exception if role does not exists.
