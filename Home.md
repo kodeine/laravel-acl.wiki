@@ -24,5 +24,6 @@
     * [Validate Permissions and Roles](https://github.com/kodeine/laravel-acl/wiki/Validate-Permissions-and-Roles)
         * Validate Roles
         * Validate Permissions
+    * [Blade Template Extensions](https://github.com/kodeine/laravel-acl/wiki/Blade-Extensions)
     * Middleware
         * [Protect Routes](https://github.com/kodeine/laravel-acl/wiki/Protect-Routes)
