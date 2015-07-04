@@ -5,7 +5,7 @@
 Add this to your composer.json file, in the require object:
 
 ```javascript
-"kodeine/laravel-acl" : "dev-master"
+"kodeine/laravel-acl": "~1.0@dev"
 ```
 
 After that, run 'composer update' to install the package.
