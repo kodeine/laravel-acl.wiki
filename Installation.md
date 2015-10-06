@@ -20,7 +20,7 @@ Add the package to your application service providers in `config/app.php`
 ```php
 'providers' => [
     ...
-    'Kodeine\Acl\AclServiceProvider',
+    Kodeine\Acl\AclServiceProvider::class,
 ],
 ```
 
