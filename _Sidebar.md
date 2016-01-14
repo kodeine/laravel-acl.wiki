@@ -7,3 +7,4 @@
 * [Get Permissions](https://github.com/kodeine/laravel-acl/wiki/Get-Permissions)
 * [Validate Permissions and Roles](https://github.com/kodeine/laravel-acl/wiki/Validate-Permissions-and-Roles)
 * [Protect Routes](https://github.com/kodeine/laravel-acl/wiki/Protect-Routes)
+* [Blade Extensions](https://github.com/kodeine/laravel-acl/wiki/Blade-Extensions)
