@@ -32,7 +32,19 @@ $roleModerator = $role->create([
 
 Lets assign created roles to a User.
 
-> **Note:** You can pass an object, an array, role->id or just a slug.
+> **Note:** You can pass an object, an array, role->id or just a slug. 
+
+Before, You should do first, use the HasRole trait in Your User Model.
+
+```php
+//...ignore
+use Kodeine\Acl\Traits\HasRole;
+class User extends Model
+{
+
+    use HasRole;
+//...ignore
+```
 
 ```php
 $user = User::find(1);
