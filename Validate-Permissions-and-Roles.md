@@ -7,7 +7,8 @@ Roles can be validated by calling `is` method.
 Validate based on User. 
 
 > **Laravel 5.3** uses `hasRole()` instead of `is()`.
-> Method is() supports comma for AND and pipe as OR operator. Or you can pass operator as a second param.
+
+> Method is()/hasRole() supports comma for AND and pipe as OR operator. Or you can pass operator as a second param.
 
 ```php
 // laravel 5.3 uses hasRole()
