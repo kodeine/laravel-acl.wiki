@@ -3,7 +3,7 @@
 You can bind multiple permissions together so they inherit ones permission.
 
 #### Why inheritance is needed?
-In some cases, you have same permission but different approach to it on different roles. For example a `client` will have different permissions on an `admin role` and different on `manager role`. If we don't use inheritance we are bundled with a lot of validations like `Auth::user()->can('view.client.as.manager|view.client.as.admin|view.client.as.webdev|...')` and the list can go on with each type of role. To make it simpler, we use permission inheritance. We can just validate permission using `Auth::user()->can('view.client')` and that makes life a lot easier. Therefore, a single permission named `client` will work different for admin or other roles.
+In some cases, you have same permission but different approach to it on different roles. For example a `client` will have different permissions on an `admin role` and different on `manager role`. If we don't use inheritance we are bundled with a lot of validations like `Auth::user()->hasPermission('view.client.as.manager|view.client.as.admin|view.client.as.webdev|...')` and the list can go on with each type of role. To make it simpler, we use permission inheritance. We can just validate permission using `Auth::user()->hasPermission('view.client')` and that makes life a lot easier. Therefore, a single permission named `client` will work different for admin or other roles.
 
 Let the example code speak.
 
@@ -75,13 +75,13 @@ $user->assignRole($roleStudent);
 
 ```php
 // user has teacher and student role
-dump($user->can('create.internships')); // results true
+dump($user->hasPermission('create.internships')); // results true
 
 // user has teacher role
-dump($user->can('create.internships')); // results true
+dump($user->hasPermission('create.internships')); // results true
 
 // user has student role
-dump($user->can('create.internships')); // results false
+dump($user->hasPermission('create.internships')); // results false
 
 dump($user->getPermissions());
 ```
