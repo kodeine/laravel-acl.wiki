@@ -44,28 +44,26 @@ Validate based on Role.
 
 ```php
 $admin = Role::first();	// administrator
-$admin->hasPermission('view.user');
-$admin->hasPermissionViewUser();	// using method.
+$admin->can('view.user');
 
 // by an array
-$admin->hasPermission(array('view.user', 'edit.user'));
+$admin->can(array('view.user', 'edit.user'));
 
 // by an array with or operator
-$admin->hasPermission(array('view.user', 'edit.user'), 'or');
+$admin->can(array('view.user', 'edit.user'), 'or');
 
 // using pipe as OR operator
 // any allowed permission will result to true.
-$admin->hasPermission('view.user|edit.user|view.admin|delete.admin');
+$admin->can('view.user|edit.user|view.admin|delete.admin');
 
 // using comma as AND operator
 // all permissions defined must be allowed to result true.
-$admin->hasPermission('view.user,edit.user,view.admin,delete.admin');
+$admin->can('view.user,edit.user,view.admin,delete.admin');
 ```
 
 > Validate based on User
 
 ```php
 $user = User::first();
-$user->hasPermission('delete.user');
-$user->hasPermissionDeleteUser();	// using method
+$user->can('delete.user');
 ```
