@@ -27,7 +27,7 @@ If you pass `protect_methods`, you define your own method names to protect resou
     For example, if user has permission to view but not update. It will allow HTTP GET method but not PUT.
 if you need to provide your own controller methods to protect you have to define them as an array.
 
-    ```php
+```php
 ['protect_alias'  => 'user', 
  'protect_methods' => [
           'create' => ['someMethod', 'anotherMethod'],
