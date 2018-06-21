@@ -2,20 +2,20 @@
 
 #### Validate Roles
 
-Roles can be validated by calling `isRole` method.
+Roles can be validated by calling `hasRole` method.
 
 Validate based on User. 
 
-> **Laravel 5.3** uses `isRole()` instead of `is()`.
+> **Laravel 5.3** uses `hasRole()` instead of `is()`.
 
-> Method is()/isRole() supports comma for AND and pipe as OR operator. Or you can pass operator as a second param.
+> Method is()/hasRole() supports comma for AND and pipe as OR operator. Or you can pass operator as a second param.
 
 ```php
 // laravel 5.3 uses hasRole()
 $user = User::first();
-$user->isRole('administrator');
-$user->isRoleAdministrator();	// using method
-$user->isRole('administrator|moderator');
+$user->hasRole('administrator');
+$user->hasRoleAdministrator();	// using method
+$user->hasRole('administrator|moderator');
 
 // laravel < 5.3
 $user = User::first();
