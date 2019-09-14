@@ -2,19 +2,19 @@
 
 #### Composer
 
-Add this to your composer.json file, in the require object:
-
-```javascript
-"kodeine/laravel-acl": "~1.0@dev"
+```
+composer require kodeine/laravel-acl
 ```
 
-After that, run 'composer update' to install the package.
+If using Laravel 5.x make sure to install version 1.0
 
+```
+composer require kodeie/laravel-acl "^1.0"
+```
 
 ## Configuration
 
-#### Register Service Provider
-
+#### If you're using Laravel 5.4 or below, you need to register the service provider
 Add the package to your application service providers in `config/app.php`
 
 ```php
@@ -24,7 +24,7 @@ Add the package to your application service providers in `config/app.php`
 ],
 ```
 
-*Publish the package migrations to your application.*
+*Publish the package config to your application.*
 
     $ php artisan vendor:publish --provider="Kodeine\Acl\AclServiceProvider"
 
