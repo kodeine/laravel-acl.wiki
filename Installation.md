@@ -9,7 +9,7 @@ composer require kodeine/laravel-acl
 If using Laravel 5.x make sure to install version 1.0
 
 ```
-composer require kodeie/laravel-acl "^1.0"
+composer require kodeine/laravel-acl "^1.0"
 ```
 
 ## Configuration
